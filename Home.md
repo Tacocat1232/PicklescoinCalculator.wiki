@@ -1,0 +1,2 @@
+Welcome to the PicklescoinCalculator wiki!
+I am making Picklescoin, the world's first hamster/household currency! You can use this calculator to tell how much it is worth, although the price changes hourly.
